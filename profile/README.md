@@ -1,4 +1,4 @@
-<a href="https://highstacklabs.com"><img src="./header.svg" alt="Highstack Labs. Una nueva forma de construir software." width="100%"></a>
+<a href="https://highstacklabs.com"><img src="./hero.svg" alt="Highstack Labs. Una nueva forma de construir software." width="100%"></a>
 
 Desarrollamos aplicaciones a medida e integramos IA en los procesos que los equipos ya utilizan. Somos un equipo repartido entre Ecuador y España.
 
